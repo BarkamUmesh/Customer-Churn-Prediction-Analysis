@@ -109,7 +109,16 @@ Best Model: XGBoost Classification
 Improved Recall after SMOTE
 ROC-AUC score showed strong churn prediction capability
 
- Conclusion
+ **Conclusion**
 
 Customer churn is driven more by service experience and customer commitment than demographics.
 By targeting high-risk customers with strategic offers and better support, businesses can significantly reduce churn.
+
+
+
+
+## Author
+**Barkam Umesh**
+**Aspiring Data Scientist ** 
+- LinkedIn: https://www.linkedin.com/in/umesh-barkam-500377374
+ 
