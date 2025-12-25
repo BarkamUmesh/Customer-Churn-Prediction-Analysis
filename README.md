@@ -3,21 +3,32 @@
 **Project Overview**
 
 --Customer churn is a critical business problem where customers stop using a company’s service.
+
 --This project focuses on predicting customer churn and identifying key drivers behind customer attrition using machine learning techniques.
+
 --The goal is not only to build predictive models but also to extract actionable business insights that help reduce churn.
 
 **Dataset**
+
 Type: Telecom Customer Churn Dataset
+
 Target Variable: Churn (Yes / No)
+
 **Features:**
 --Demographics (gender, dependents, partner)
+
 --Services (internet, phone, tech support, security)
+
 --Contract & billing details
+
 --Payment methods
+
 --Tech Stack & Tools
 
-**Language:** Python 
+**Language:** Python
+
 **Libraries:**Pandas, NumPyMatplotlib, SeabornScikit-learn
+
 ** Imbalanced-learn:** SMOTE
 
 **Hyperparameter Tuning(Gird SearchCV)**
