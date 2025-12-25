@@ -8,11 +8,11 @@
 
 --The goal is not only to build predictive models but also to extract actionable business insights that help reduce churn.
 
-**Dataset**
+# Dataset
 
-Type: Telecom Customer Churn Dataset
+**Type:** Telecom Customer Churn Dataset
 
-Target Variable: Churn (Yes / No)
+**Target Variable:** Churn (Yes / No)
 
 **Features:**
 --Demographics (gender, dependents, partner)
@@ -27,9 +27,9 @@ Target Variable: Churn (Yes / No)
 
 **Language:** Python
 
-**Libraries:**Pandas, NumPyMatplotlib, SeabornScikit-learn
+**Libraries:** Pandas, NumPyMatplotlib, SeabornScikit-learn
 
-** Imbalanced-learn:** SMOTE
+**Imbalanced-learn:** SMOTE
 
 **Hyperparameter Tuning(Gird SearchCV)**
 
